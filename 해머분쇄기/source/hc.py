@@ -315,7 +315,7 @@ cx_, cy_ = S(-300, 1260); leader(cx_, cy_, cx_ - 4, S(0, g.ZH)[1] - 9); label(cx
 # ------------------------------------------------------------------ frame, title, spec table, red block
 BW = 0.6
 add(f'<rect x="10" y="10" width="400" height="277" fill="none" stroke="{INK}" stroke-width="{BW}"/>')
-TITLE = os.environ.get('TITLE', '해머 분쇄기')
+TITLE = os.environ.get('TITLE', '2차 분쇄기')
 TITLE_FS = 9.2 / 0.814
 tw = 54.6 / 5 * len(TITLE.replace(' ', '')) + 5.0 * TITLE.count(' ')
 text(203.0, 38.3 - 0.056 * TITLE_FS, TITLE, KR, TITLE_FS, 300, tl=tw)
